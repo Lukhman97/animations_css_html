@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        body{
+            background-color:red;
+            width: 50%;
+            height: 50%;
+            justify-content: center;
+            position: relative;
+            z-index: 70;
+
+        }
+        .one{
+            width: 1900px;
+            height: 1900px;
+            background-color: blue;
+            z-index: 100;
+            border-radius: 1900px;
+            /* align-content: center; */
+            position: relative;
+            margin-top: 15%;
+            animation-name: outer_rotate;
+
+            
+            animation-duration: 4s;
+            animation-delay: 1s;
+            animation-iteration-count: infinite;
+            /* transform: rotate(360deg); */
+            transition: transform 3s;
+        }
+        .two{
+            width: 600px;
+            height: 600px;
+            background-color: white;
+            z-index: 120;
+            position:absolute;
+            margin-top: 600px;
+            margin-left: 600px;
+            
+            border-radius: 600px;
+            animation-name: ineer_rotate;
+            animation-delay: 3s;
+            animation-duration: 4s;
+            animation-iteration-count: infinite;
+            /* transform: rotate(360deg); */
+            transition: 3s ;
+        }
+        @keyframes inner_rotate{
+            from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes outer_rotate{
+            from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }
+        }
+        
+        
+    </style>
+</head>
+<body>
+   <center>
+     <div class="one">
+        <div class="two">
+            <div class="three">
+
+            </div>
+        </div>
+    </div>
+   </center>
+</body>
+</html>

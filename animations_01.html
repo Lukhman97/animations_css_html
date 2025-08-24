@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        .border{
+            width: 100%;
+            background-color: red;
+            height: 2500px;
+           
+            position: relative;
+
+        }
+        .one{
+            animation-name: lukh;
+            width: 700px;
+            height: 700px;
+            border-radius: 600px;
+            background-color: gold;
+            /* bac */
+            animation-duration: 6s;
+            animation-iteration-count: infinite;
+            animation-delay: 1s;
+            margin-left: 1700px;
+            margin-top: 900px;
+            position: absolute;
+
+        }
+        .two{
+            align-content: center;
+            animation-name: lukh1;
+            width: 500px;
+            height: 500px;
+            border-radius: 600px;
+            background-color:red;
+            animation-duration: 6s;
+            animation-iteration-count: infinite;
+            animation-delay: 1s;
+            animation-timing-function: linear;
+            animation-direction: normal;
+             /* margin-left: 30px; 
+            margin-top: 50px;  */
+            margin-top: 50px;
+            margin-left: 50px;
+            align-content: center;
+            position: absolute;
+            z-index: 40;
+            /* display: flex;
+            justify-content: center;
+            align-items: center;
+        } */
+        }
+        @keyframes lukh{
+            0%{
+                width: 700px;
+                height: 700px;
+
+            }
+            50%{
+                width: 550px;
+                height: 550px;
+            }
+            100%{
+                width: 700px;
+                height: 700px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="border">
+        <div class="one">
+        <center>
+            <div class="two" ></div>
+        </center>
+    </div>
+    </section>
+</body>
+</html>
